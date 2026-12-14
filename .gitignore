@@ -5,3 +5,7 @@
 
 # UAV media is delivered outside Git.
 /api/FileUploads/uav/
+
+# Local VNDMS synchronization journal and server-only secrets.
+/api/App_Data/vndms-sync/
+/api/appsettings.Secrets.json
