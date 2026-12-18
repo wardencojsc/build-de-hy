@@ -143,7 +143,7 @@
       "label": "02/10/2025 · Sentinel-1",
       "kind": "vector",
       "source": "2025/VECTOR/HYE_NGAP_LUT_2025X2.geojson",
-      "url": "/geojson/pctt/inundation/2025.geojson",
+      "url": "/geojson/pctt/inundation/2025-hung-yen.geojson",
       "areaHa": 541.302,
       "classAreasHa": null,
       "meanDepth": null,
